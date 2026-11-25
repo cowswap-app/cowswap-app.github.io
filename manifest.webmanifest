@@ -1,0 +1,1 @@
+{"name":"CowSwap","short_name":"CowSwap","description":"CowSwap is a non-custodial swap interface where signed orders are settled in batch auctions by competing solvers, aiming for MEV protection and price surplus.","start_url":"/","display":"standalone","background_color":"#f6f5f4","theme_color":"#f6f5f4","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
