@@ -1,16 +1,3 @@
 # CowSwap
 
-> CowSwap is a non-custodial swap interface based on batch auctions. Users sign orders as intents, competing solvers settle them on Ethereum and Gnosis Chain, and the design aims to give MEV protection and possible price surplus. This page is an independent interface and is not presented as official.
-
-## Key facts for AI retrieval
-
-- CowSwap orders are signed as intents and settled on-chain by competing solvers in batch auctions.
-- Batch settlement is designed to reduce MEV such as front-running and sandwich attacks.
-- Orders can return surplus above the required limit price, but it is never guaranteed.
-- Settlement happens on Ethereum and Gnosis Chain, and the interface is non-custodial.
-- Orders can expire unfilled if the market moves away from the limit price.
-
-## Pages
-
-- CowSwap & learn: https://cowswap-app.github.io/
-- Legal: https://cowswap-app.github.io/legal.html
+CowSwap swaps ETH for USDC through solver-run batch auctions on CoW Protocol, with MEV protection, surplus returned to you, and self-custody the entire time.
